@@ -1,0 +1,127 @@
+CURSO DE PHP
+
+história do php 
+
+1 - PARA APRENDER PHP, TEMOS QUE SABER HTML E ALGORITMO 
+
+2 - HTML E PHP SE CONECTA COMO CLIENTE E SERVIDOR
+
+3 - PHP -> PERSONAL, HOME, PAGE, TOOLS
+
+4 - PHP UTILIZA MUITO COMANDO UTILIZADDO NO PERL 
+
+5 - PHP -> PHP, HYPERTEXT, PREPROCESSOR
+------------------------------------------------------------------------------------------------------------
+como funciona o php 
+
+1 -  cliente side = tecnologia do lado do cliente, trabalho de carregar o html e outras
+
+2 - php usa o apache que interpreta o php 
+
+3 - server side = do lado do servidor , no caso o php fica do lado do servidor
+
+4 - lembrando que temos que ter um servidor para ter php 
+
+5 - para ter um servidor precisamos do APACHE, MYSQL, PHP
+
+6 - temos algumas plataformas para os O.S
+wamp 
+lamp
+mamp
+-------------------------------------------------------------------------------------------------------------------
+como instalar o php 
+
+1 - temos a ferramenta que vem tudo PHP DEVSERVER | LOCAL PHP DEVELOPMENT ENVIRONMENT 
+
+2 - temos que ter um interpretador de código como PHPSTORM
+
+3 - no caso em tags o php nao vai para o cliente , mesmo em inpesão ou f12 nao parace para o cliente 
+
+
+-------------------------------------------------------------------------------------------------------------------
+
+Variável em php
+
+1 - em php temos 2 variaveis de saida , print e o printf
+
+2  - toda variável em php começa com $
+
+3 - o símbolo <- seria como fosse o =
+4 - em php não precisamos declarar a variável , ou seja, não precisamos falar se e booleana, float, real 
+
+5  - como chamar elas:
+inteiro = int, integer
+real = real, float, double
+caractere = string
+lógico = true = 1 , false = vazio
+
+6 - lembre tem que colocar a variável e ao chamar ela com a mesma letras 
+-------------------------------------------------------------------------------------------------------------------
+Operadores Aritméticos 
+
+1 -  lembre nao tem como abrir php no navegador, tem que estar preparada para servidores 
+
+2  - quais as ordens que são resolvidos os operadores A
+parênteses ( )
+multiplicação, divisão, módulo, adição, subtração
+
+3 - PHP tem algumas formas aritméticas prontas já como valores 
+abs ( ) isso e o valor absoluto
+pow ( ) potenciação
+sqrt ( ) raiz quadrada
+round ( ) arredondamento de número  
+intval ( ) parte inteira de um número real
+number_format ( ) formatação de números como fosse moedas
+
+-------------------------------------------------------------------------------------------------------------------
+Operadores de Atribuição
+
+1 - o que é atribuição , quando pegamos uma variavel e colocamos conteúdo dentro dela 
+
+2 - EXISTEM 2 OPERADORES DE INCREMENTO
+pré-incremento
+pós-incremento
+pré-decremento
+pós-decremento
+
+3 - para podermos tirar algum valor com o incremento devemos fazer antes o sinal de operação
+normal $atual. quando vamos tirar ou adicionar ++$atual –$atual
+
+Operadores Relacionais
+
+1 - como fazer comparações em php, operadores relacionais
+maior $a > $b
+menor $a < $b
+maior ou igual $a >= $b
+menor ou igual $a <= $b
+diferente $a <> $b ou $a != $b
+igual $a == $b
+idêntico $a === $b
+operador ternario  expressão? true : false 
+
+2 - Operadores lógicos 
+and && (ambos verdadeiros)
+or || (um dos lados tem que ser verdadeiros)
+xor ( um lado oposto do outro verdadeiro e falso)
+! (ao contrário exemplo se é falso ele muda)
+-------------------------------------------------------------------------------------------------------------------
+
+Estrutura condicional IF e else
+
+1 - como criar condições em php 
+$maior = $a > $b ? $a : $b; (maneira ternaria)
+
+2 - maneira de fazer usando if e else
+if ($a > $b ) {
+	$maior = $a;
+
+ } 
+else {
+
+	$maior = $b;
+ }
+
+
+-------------------------------------------------------------------------------------------------------------------
+
+
