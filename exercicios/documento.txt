@@ -124,4 +124,23 @@ else {
 
 -------------------------------------------------------------------------------------------------------------------
 
+ESTRUTURAS CONDICIONAIS SWITCH
 
+1 - condições de múltiplos casos “calculadora e múltiplos casos”
+
+2 - switch($op) { 
+	caso 1 : echo “A”;break;
+	caso 2 : echo “B”;break;
+	default : echo “erro”;
+}
+---------------------------------------------------------------------------------------------------------------------
+
+ESTRUTURA DE REPETIÇÃO WHILE
+
+1 -  repetição com teste logico no inicio 
+$c = 1;
+while ( $c <= 10) { 
+	echo $c;
+	$c++;
+
+}
